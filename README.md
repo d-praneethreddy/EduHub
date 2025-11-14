@@ -63,10 +63,9 @@ It’s a robust solution for anyone looking to build or understand a scalable, f
 
 ## 🖼️ Screenshots
 
-| Home Page | Student Dashboard | Instructor Dashboard |
-|-----------|-------------------|----------------------|
-| ![Home](https://res.cloudinary.com/dsbkzhsxq/image/upload/v1753421543/Screenshot_2025-07-25_110054_whqibx.png) | ![Student](https://res.cloudinary.com/dsbkzhsxq/image/upload/v1753421728/Screenshot_2025-07-25_110410_zdldph.png) | ![Instructor](https://res.cloudinary.com/dsbkzhsxq/image/upload/v1753421816/Screenshot_2025-07-25_110631_b9pzfb.png) |
-
+| Home Page | 
+|-----------|
+| ![Home](https://res.cloudinary.com/dsbkzhsxq/image/upload/v1753421543/Screenshot_2025-07-25_110054_whqibx.png) |
 ---
 
 ## 🛠️ Installation
