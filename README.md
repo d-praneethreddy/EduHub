@@ -140,10 +140,8 @@ REACT_APP_RAZORPAY_KEY=your_razorpay_key
 ---
 
 ## 👨‍💻 Author
-**Koushik Mediga**
-- 📧 koushikmediga@gmail.com
-- 🔗 [LinkedIn](https://www.linkedin.com/in/koushik-mediga-532983247/)
-- 🔗 [Portfolio](https://portfolio-website-omega-vert.vercel.app/)
+**Donthireddy Praneeth Reddy**
+- 📧 praneethreddydonthireddy@gmail.com
 
 ---
 
