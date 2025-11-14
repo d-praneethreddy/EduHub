@@ -73,7 +73,7 @@ It’s a robust solution for anyone looking to build or understand a scalable, f
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Koushik-Mediga/eduhub.git
+git clone https://github.com/d-praneethreddy/EduHub.git
 cd eduhub
 ```
 
